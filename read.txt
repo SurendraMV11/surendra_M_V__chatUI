@@ -1,0 +1,14 @@
+# Chat UI Project
+
+## Description
+Modern ChatGPT-style chat interface built using HTML, CSS, JavaScript, jQuery, and Bootstrap.
+
+## Features
+- Chat UI with user & AI messages
+- Smart replies
+- Typing animation
+- Suggestion cards
+- Responsive design
+
+## Run
+Open index.html in browser or Live Server

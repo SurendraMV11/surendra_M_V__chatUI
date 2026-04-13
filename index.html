@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Premium Chat UI</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h5>💬 Chat UI</h5>
+        <button id="newChat">+ New Chat</button>
+    </div>
+
+    <!-- Chat -->
+    <div class="chat">
+
+        <!-- Welcome -->
+        <div id="welcome" class="welcome">
+            <h2>Welcome 👋</h2>
+
+            <div class="cards">
+                <div class="card suggestion">Explain AI</div>
+                <div class="card suggestion">Help with coding</div>
+                <div class="card suggestion">HTML basics</div>
+                <div class="card suggestion">CSS tips</div>
+            </div>
+        </div>
+
+        <!-- Messages -->
+        <div id="chatBox" class="chat-box"></div>
+
+        <!-- Typing -->
+        <div id="typing" class="typing" style="display:none;">
+            <span></span><span></span><span></span>
+        </div>
+
+        <!-- Input -->
+        <div class="input-area">
+            <textarea id="msg" placeholder="Send a message..."></textarea>
+            <button id="send" disabled><i class="fa fa-paper-plane"></i></button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="chatting.js"></script>
+
+</body>
+</html>
